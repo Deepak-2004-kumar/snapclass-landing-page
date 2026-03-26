@@ -575,7 +575,7 @@ h4 {
 }
 
 @media (max-width: 768px) {
-    .logo-text {
+    .navbar .logo-text {
         display: none;
     }
 
